@@ -26,26 +26,23 @@ LinkedIn：[yenlinwu](https://www.linkedin.com/in/yenlinwu/)
 
 ## 課程大綱與教材
 
-| 週次 | 日期 | 主題 | 工具／技術 | 教材 |
-|---|---|---|---|---|
-| W1 | 09/15 | 網路爬蟲概論與開發環境建置 | VS Code · Python 3 | [Week_01](./Week_01) |
-| W2 | 09/22 | Python 網路爬蟲程式設計基礎 | 虛擬環境 · pd.read_html 爬取資料表 | [Week_02](./Week_02) |
-| W3 | 09/29 | HTTP 通訊協定與網頁資料請求 | HTTP · requests | [Week_03](./Week_03) |
-| W4 | 10/06 | HTML 網頁結構解析與資料擷取 | BeautifulSoup · read_html | [Week_04](./Week_04) |
-| W5 | 10/13 | 正規表達式與文字資料擷取 | 正規表達式 re | [Week_05](./Week_05) |
-| W6 | 10/20 | 分頁爬取、資料儲存與爬蟲規範 | 分頁 · SQLite · robots.txt | [Week_06](./Week_06) |
-| W7 | 10/27 | AI 輔助程式開發與產出驗證 | Codeium/Windsurf · AI 輔助編程 | 尚未發布 |
-| W8 | 11/03 | 動態網頁爬取與 API 資料擷取 | JSON 解析 | [Unit_07](./Unit_07) |
-| W9 | 11/10 | 期中評量 | Take-home Midterm Exam | [Take-home_Midterm_Exam](./Take-home_Midterm_Exam) |
-| W10 | 11/17 | 資料清理與前處理 | pandas | 尚未發布 |
-| W11 | 11/24 | 資料整理與轉換 | pandas（groupby · merge） | 尚未發布 |
-| W12 | 12/01 | 探索式資料分析 | 敘述統計 · 趨勢/異常 | 尚未發布 |
-| W13 | 12/08 | 資料視覺化與結果解讀 | matplotlib | 尚未發布 |
-| W14 | 12/15 | 文字資料探勘 | 斷詞 · 詞頻 · 文字雲 | 尚未發布 |
-| W15 | 12/22 | 互動式資料視覺化與應用建置 | Plotly · Gradio · Hugging Face Spaces | 尚未發布 |
-| W16 | 12/29 | AI 輔助應用開發：Replit Agent | Replit Agent · 雲端 agent | 尚未發布 |
-| W17 | 01/05 | AI 輔助應用開發：Bolt.new 與課程問題回顧 | Bolt.new · AI 全端生成 | 尚未發布 |
-| W18 | 01/12 | 期末專題成果發表 | 成果發表 · 課程總結 | 尚未發布 |
+| 單元 | 主題 | 工具／技術 | 教材 |
+|---|---|---|---|
+| 01 | 網路爬蟲概論與開發環境建置 | VS Code · Python 3 | [Week_01](./Week_01) |
+| 02 | Python 網路爬蟲程式設計基礎 | 虛擬環境 · pd.read_html 爬取資料表 | [Week_02](./Week_02) |
+| 03 | HTTP 通訊協定與網頁資料請求 | HTTP · requests | [Week_03](./Week_03) |
+| 04 | HTML 網頁結構解析與資料擷取 | BeautifulSoup · read_html | [Week_04](./Week_04) |
+| 05 | 正規表達式與文字資料擷取 | 正規表達式 re | [Week_05](./Week_05) |
+| 06 | 分頁爬取、資料儲存與爬蟲規範 | SQLite · robots.txt | [Week_06](./Week_06) |
+| 07 | API 資料擷取 | JSON 解析 | [Unit_07](./Unit_07) |
+| 08 | 動態網頁爬取 | Selenium | [Unit_08](./Unit_08) |
+| 09 |  資料整理與轉換 | pandas（groupby · merge） | 尚未發布 |
+| 10 |  探索式資料分析 | 敘述統計 · 趨勢/異常 | 尚未發布 |
+| 11 |  資料視覺化與結果解讀 | matplotlib | 尚未發布 |
+| 12 |  文字資料探勘 | 斷詞 · 詞頻 · 文字雲 | 尚未發布 |
+| 13 |  互動式資料視覺化與應用建置 | Plotly · Gradio · Hugging Face Spaces | 尚未發布 |
+| 14 | AI 輔助應用開發：Replit Agent | Replit Agent · 雲端 agent | 尚未發布 |
+| 15 |  AI 輔助應用開發：Bolt.new 與課程問題回顧 | Bolt.new · AI 全端生成 | 尚未發布 |
 
 
 ## 常見問題
