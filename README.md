@@ -36,13 +36,10 @@ LinkedIn：[yenlinwu](https://www.linkedin.com/in/yenlinwu/)
 | 06 | 分頁爬取、資料儲存與爬蟲規範 | SQLite · robots.txt | [Week_06](./Week_06) |
 | 07 | API 資料擷取 | JSON 解析 | [Unit_07](./Unit_07) |
 | 08 | 動態網頁爬取 | Selenium | [Unit_08](./Unit_08) |
-| 09 |  資料整理與轉換 | pandas（groupby · merge） | 尚未發布 |
-| 10 |  探索式資料分析 | 敘述統計 · 趨勢/異常 | 尚未發布 |
-| 11 |  資料視覺化與結果解讀 | matplotlib | 尚未發布 |
-| 12 |  文字資料探勘 | 斷詞 · 詞頻 · 文字雲 | 尚未發布 |
-| 13 |  互動式資料視覺化與應用建置 | Plotly · Gradio · Hugging Face Spaces | 尚未發布 |
-| 14 | AI 輔助應用開發：Replit Agent | Replit Agent · 雲端 agent | 尚未發布 |
-| 15 |  AI 輔助應用開發：Bolt.new 與課程問題回顧 | Bolt.new · AI 全端生成 | 尚未發布 |
+| 09 | AI Agent 協作爬蟲開發 : 脈絡工程 | AGENTS.md · Prompt · Skill | [Unit_09](./Unit_09) |
+| 10 | AI Agent 協作爬蟲開發 : 規格驅動開發(SDD) | spec.md | 尚未發布 |
+| 11 | AI Agent 協作爬蟲開發 : 測試驅動開發(TDD)  | pytest | 尚未發布 |
+| 12 | AI Agent 協作爬蟲開發 : Obsidian 知識管理應用 | Obsidian | 尚未發布 |
 
 
 ## 常見問題
