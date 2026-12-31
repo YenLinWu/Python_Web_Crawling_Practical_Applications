@@ -2,7 +2,7 @@
 #
 # 任務：只用 Selenium 抓 Quotes to Scrape 第一頁的每一句名言，且存成 unit_08_quotes_js_page_1.csv 。
 # 練習網站：https://quotes.toscrape.com/js/
-# 任務：
+# 步驟：
 #   Step 1 開瀏覽器        webdriver.Chrome()
 #   Step 2 開網頁          driver.get(URL)
 #   Step 3 等元素出現      WebDriverWait 等 div.quote（不要用 time.sleep 猜秒數）
